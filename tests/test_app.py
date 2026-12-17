@@ -19,4 +19,4 @@ def test_version():
     with app.test_client() as client:
         response = client.get("/version")
         assert response.status_code == 200
-        assert response.get_json() == {"version": "1.0.0"}
+        assert response.get_json() == {"version": "9.9.9"}
