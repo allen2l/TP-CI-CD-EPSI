@@ -33,3 +33,15 @@ jobs:
 
       - name: Execution des tests
         run: python -m pytest -v
+
+
+  docker-build:
+    needs: tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout du code
+        uses: actions/checkout@v4
+
+      - name: Construction de l'image Docker
+        run: docker build -t todo-app:1.0.0 .
