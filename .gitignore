@@ -6,3 +6,6 @@ __pycache__/
 *.sqlite
 *.log
 __pycache__/
+
+.venv/
+.pytest_cache/

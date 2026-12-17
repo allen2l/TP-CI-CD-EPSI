@@ -1,7 +1,15 @@
-from flask import Flask, render_template, request, redirect
+from flask import Flask, render_template, request, redirect, jsonify
 from todo.tasks import load_tasks, save_tasks
 
 app = Flask(__name__)
+@app.route('/health', methods=['GET'])
+def health():
+    return jsonify({"status": "ok"}), 200
+
+
+@app.route('/version', methods=['GET'])
+def version():
+    return jsonify({"version": "1.0.0"}), 200
 
 @app.route('/')
 def index():
