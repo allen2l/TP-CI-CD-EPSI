@@ -19,7 +19,7 @@ def test_version():
     with app.test_client() as client:
         response = client.get("/version")
         assert response.status_code == 200
-        assert response.get_json() == {"version": "1.0.0"}
+        assert response.get_json() == {"version": "2.0.0"}
 
 
 def test_not_found():
