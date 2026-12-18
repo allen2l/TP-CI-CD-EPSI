@@ -9,7 +9,7 @@ def health():
 
 @app.route('/version', methods=['GET'])
 def version():
-    return jsonify({"version": "1.0.0"}), 200
+    return jsonify({"version": "2.0.0"}), 200
 
 @app.route('/')
 def index():
