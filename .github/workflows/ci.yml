@@ -162,7 +162,7 @@ jobs:
         env:
           PREPROD_HOST: ${{ vars.PREPROD_HOST }}
           IMAGE_DIGEST: ${{ needs.docker-build.outputs.image }}
-          EXPECTED_VERSION: '99.0.0'
+          EXPECTED_VERSION: '2.0.0'
         run: |
           set -euo pipefail
 
